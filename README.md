@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Gradulon WordPress Theme
 
 Website-only Gradulon theme for WordPress / Hostinger hosting.
@@ -8,3 +9,7 @@ Website-only Gradulon theme for WordPress / Hostinger hosting.
 3. Activate, then create pages using the templates in `gradulon/README.md`
 
 This repository contains theme source only — no backend / PocketBase, and no zip archives.
+=======
+# Gradulon-
+Our company website
+>>>>>>> 54eda6d73bc770d40408e0b2732e3405b76ef13f
