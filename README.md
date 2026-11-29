@@ -1,8 +1,10 @@
 ﻿# Gradulon WordPress Theme
 
-Website-only theme for Hostinger / WordPress hosting (no PocketBase backend).
+Website-only Gradulon theme for WordPress / Hostinger hosting.
 
 ## Install
-1. Download `Gradulon-WordPress-Theme.zip`
+1. Zip the `gradulon` folder locally (or upload the folder via SFTP)
 2. WordPress Admin → Appearance → Themes → Add New → Upload Theme
-3. Activate, then create pages with the templates listed in `gradulon/README.md`
+3. Activate, then create pages using the templates in `gradulon/README.md`
+
+This repository contains theme source only — no backend / PocketBase, and no zip archives.
